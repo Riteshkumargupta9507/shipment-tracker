@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Shipment Milestone Tracker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2>Shipment Milestone Tracker</h2>
+
+<form id="shipmentForm">
+  <input type="text" id="jobNo" placeholder="Job Number" required>
+  <input type="text" id="customer" placeholder="Customer Name" required>
+
+  <select id="mode">
+    <option value="Air">Air</option>
+    <option value="Sea">Sea</option>
+    <option value="Road">Road</option>
+  </select>
+
+  <label>Booking</label>
+  <input type="date" id="booking">
+
+  <label>Stuffing</label>
+  <input type="date" id="stuffing">
+
+  <label>Gate-in</label>
+  <input type="date" id="gateIn">
+
+  <label>Sailing</label>
+  <input type="date" id="sailing">
+
+  <label>Arrival</label>
+  <input type="date" id="arrival">
+
+  <label>Delivery</label>
+  <input type="date" id="delivery">
+
+  <button type="submit">Save Shipment</button>
+</form>
+
+<hr>
+
+<table border="1" width="100%">
+  <thead>
+    <tr>
+      <th>Job No</th>
+      <th>Customer</th>
+      <th>Mode</th>
+      <th>Last Milestone</th>
+      <th>Delay (Days)</th>
+      <th>Status</th>
+    </tr>
+  </thead>
+  <tbody id="shipmentTable"></tbody>
+</table>
+
+<script src="script.js"></script>
+</body>
+</html>
